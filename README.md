@@ -10,8 +10,8 @@
 
 ## 🚀 Quick Overview
 
-- 💼 **Internships:** Completed Data Analytics & Machine Learning internships at **Persevex**
-- 🎓 **Education:** **Sri Venkateswara College of Science and Management Studies, **Bangalore**
+- 💼 **Internship:** Completed Data Analytics & Machine Learning internship at **Persevex**
+- 🎓 **Education:** **Sri Venkateswara College of Science and Management Studies, Bangalore**
 - 📊 **Projects:** Built end-to-end analytics dashboards & causal inference projects
 - 🧰 **Core Stack:** Python, SQL, Power BI, Advanced Excel, Pandas, NumPy, Seaborn
 - 📫 **Contact:** [punithpatil2412@gmail.com](mailto:punithpatil2412@gmail.com)
